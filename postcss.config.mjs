@@ -1,12 +1,8 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+const config = {
+  plugins: {
+    tailwindcss: {},
+    autoprefixer: {},
+  },
+};
 
-:root {
-color-scheme: dark;
-}
-
-body {
-background-color: #09090b;
-color: #f4f4f5;
-}
+export default config;
